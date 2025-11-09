@@ -1,0 +1,286 @@
+Folder PATH listing for volume New Volume
+Volume serial number is 906C-AAC0
+D:.
+¦   .gitattributes
+¦   .gitignore
+¦   cautruc.txt
+¦   HELP.md
+¦   mvnw
+¦   mvnw.cmd
+¦   pom.xml
+¦   tree.txt
+¦   
++---.mvn
+¦   +---wrapper
+¦           maven-wrapper.properties
+¦           
++---.vscode
+¦       settings.json
+¦       
++---src
+¦   +---main
+¦   ¦   +---java
+¦   ¦   ¦   +---com
+¦   ¦   ¦       +---linhkien_pc
+¦   ¦   ¦           +---linhkien_pc_backend
+¦   ¦   ¦               ¦   LinhkienPcBackendApplication.java
+¦   ¦   ¦               ¦   
+¦   ¦   ¦               +---analytics
+¦   ¦   ¦               ¦   +---controller
+¦   ¦   ¦               ¦   ¦       DashboardController.java
+¦   ¦   ¦               ¦   ¦       
+¦   ¦   ¦               ¦   +---payload
+¦   ¦   ¦               ¦   ¦       RevenueStatisticDTO.java
+¦   ¦   ¦               ¦   ¦       
+¦   ¦   ¦               ¦   +---repository
+¦   ¦   ¦               ¦   ¦       OrderAnalyticsRepository.java
+¦   ¦   ¦               ¦   ¦       
+¦   ¦   ¦               ¦   +---service
+¦   ¦   ¦               ¦       ¦   AnalyticsService.java
+¦   ¦   ¦               ¦       ¦   
+¦   ¦   ¦               ¦       +---strategy
+¦   ¦   ¦               ¦               MonthlyStrategy.java
+¦   ¦   ¦               ¦               TimeAggregationStrategy.java
+¦   ¦   ¦               ¦               
+¦   ¦   ¦               +---catalog
+¦   ¦   ¦               ¦   +---controller
+¦   ¦   ¦               ¦   ¦       CategoryController.java
+¦   ¦   ¦               ¦   ¦       ManufacturerController.java
+¦   ¦   ¦               ¦   ¦       ProductController.java
+¦   ¦   ¦               ¦   ¦       
+¦   ¦   ¦               ¦   +---entity
+¦   ¦   ¦               ¦   ¦       Category.java
+¦   ¦   ¦               ¦   ¦       Inventory.java
+¦   ¦   ¦               ¦   ¦       Manufacturer.java
+¦   ¦   ¦               ¦   ¦       Product.java
+¦   ¦   ¦               ¦   ¦       ProductAttribute.java
+¦   ¦   ¦               ¦   ¦       ProductAttributeValue.java
+¦   ¦   ¦               ¦   ¦       
+¦   ¦   ¦               ¦   +---payload
+¦   ¦   ¦               ¦   ¦       ProductCreateRequestDTO.java
+¦   ¦   ¦               ¦   ¦       ProductSearchCriteria.java
+¦   ¦   ¦               ¦   ¦       
+¦   ¦   ¦               ¦   +---repository
+¦   ¦   ¦               ¦   ¦       CategoryRepository.java
+¦   ¦   ¦               ¦   ¦       InventoryRepository.java
+¦   ¦   ¦               ¦   ¦       ManufacturerRepository.java
+¦   ¦   ¦               ¦   ¦       ProductRepository.java
+¦   ¦   ¦               ¦   ¦       
+¦   ¦   ¦               ¦   +---service
+¦   ¦   ¦               ¦       ¦   InventoryService.java
+¦   ¦   ¦               ¦       ¦   ProductService.java
+¦   ¦   ¦               ¦       ¦   
+¦   ¦   ¦               ¦       +---specification
+¦   ¦   ¦               ¦               ProductSpecification.java
+¦   ¦   ¦               ¦               
+¦   ¦   ¦               +---chatbot
+¦   ¦   ¦               ¦   +---controller
+¦   ¦   ¦               ¦   ¦       AdminChatbotController.java
+¦   ¦   ¦               ¦   ¦       ChatController.java
+¦   ¦   ¦               ¦   ¦       
+¦   ¦   ¦               ¦   +---entity
+¦   ¦   ¦               ¦   ¦       ChatbotConfig.java
+¦   ¦   ¦               ¦   ¦       ChatLog.java
+¦   ¦   ¦               ¦   ¦       UserSpamScore.java
+¦   ¦   ¦               ¦   ¦       
+¦   ¦   ¦               ¦   +---payload
+¦   ¦   ¦               ¦   +---repository
+¦   ¦   ¦               ¦   ¦       ChatLogRepository.java
+¦   ¦   ¦               ¦   ¦       UserSpamScoreRepository.java
+¦   ¦   ¦               ¦   ¦       
+¦   ¦   ¦               ¦   +---service
+¦   ¦   ¦               ¦       ¦   GeminiAIService.java
+¦   ¦   ¦               ¦       ¦   GeminiAPIClient.java
+¦   ¦   ¦               ¦       ¦   SpamClassifierService.java
+¦   ¦   ¦               ¦       ¦   
+¦   ¦   ¦               ¦       +---intent
+¦   ¦   ¦               ¦               IntentProcessor.java
+¦   ¦   ¦               ¦               
+¦   ¦   ¦               +---common
+¦   ¦   ¦               ¦   +---config
+¦   ¦   ¦               ¦   ¦       AppConstants.java
+¦   ¦   ¦               ¦   ¦       SecurityConfig.java
+¦   ¦   ¦               ¦   ¦       SwaggerConfig.java
+¦   ¦   ¦               ¦   ¦       
+¦   ¦   ¦               ¦   +---exception
+¦   ¦   ¦               ¦   ¦       MyGlobalExceptionHandler.java
+¦   ¦   ¦               ¦   ¦       ResourceNotFoundException.java
+¦   ¦   ¦               ¦   ¦       
+¦   ¦   ¦               ¦   +---util
+¦   ¦   ¦               ¦           ModelMapperUtil.java
+¦   ¦   ¦               ¦           
+¦   ¦   ¦               +---order
+¦   ¦   ¦               ¦   +---controller
+¦   ¦   ¦               ¦   ¦       CartController.java
+¦   ¦   ¦               ¦   ¦       OrderController.java
+¦   ¦   ¦               ¦   ¦       
+¦   ¦   ¦               ¦   +---entity
+¦   ¦   ¦               ¦   ¦       Order.java
+¦   ¦   ¦               ¦   ¦       ShippingAddress.java
+¦   ¦   ¦               ¦   ¦       ShoppingCart.java
+¦   ¦   ¦               ¦   ¦       
+¦   ¦   ¦               ¦   +---payload
+¦   ¦   ¦               ¦   ¦       CheckoutRequestDTO.java
+¦   ¦   ¦               ¦   ¦       
+¦   ¦   ¦               ¦   +---repository
+¦   ¦   ¦               ¦   ¦       OrderRepository.java
+¦   ¦   ¦               ¦   ¦       
+¦   ¦   ¦               ¦   +---service
+¦   ¦   ¦               ¦           CartService.java
+¦   ¦   ¦               ¦           OrderService.java
+¦   ¦   ¦               ¦           
+¦   ¦   ¦               +---payment
+¦   ¦   ¦               ¦   +---controller
+¦   ¦   ¦               ¦   ¦       PaymentCallbackController.java
+¦   ¦   ¦               ¦   ¦       
+¦   ¦   ¦               ¦   +---entity
+¦   ¦   ¦               ¦   ¦       Payment.java
+¦   ¦   ¦               ¦   ¦       
+¦   ¦   ¦               ¦   +---repository
+¦   ¦   ¦               ¦   ¦       PaymentRepository.java
+¦   ¦   ¦               ¦   ¦       
+¦   ¦   ¦               ¦   +---service
+¦   ¦   ¦               ¦       ¦   PaymentService.java
+¦   ¦   ¦               ¦       ¦   
+¦   ¦   ¦               ¦       +---adapter
+¦   ¦   ¦               ¦               PaymentGatewayAdapter.java
+¦   ¦   ¦               ¦               VnPayAdapter.java
+¦   ¦   ¦               ¦               
+¦   ¦   ¦               +---review
+¦   ¦   ¦               ¦   +---controller
+¦   ¦   ¦               ¦   ¦       AdminReviewController.java
+¦   ¦   ¦               ¦   ¦       ReviewController.java
+¦   ¦   ¦               ¦   ¦       
+¦   ¦   ¦               ¦   +---entity
+¦   ¦   ¦               ¦   ¦       Review.java
+¦   ¦   ¦               ¦   ¦       
+¦   ¦   ¦               ¦   +---payload
+¦   ¦   ¦               ¦   +---repository
+¦   ¦   ¦               ¦   ¦       ReviewRepository.java
+¦   ¦   ¦               ¦   ¦       
+¦   ¦   ¦               ¦   +---service
+¦   ¦   ¦               ¦           ReviewService.java
+¦   ¦   ¦               ¦           
+¦   ¦   ¦               +---user
+¦   ¦   ¦                   +---controller
+¦   ¦   ¦                   ¦       AuthController.java
+¦   ¦   ¦                   ¦       UserController.java
+¦   ¦   ¦                   ¦       
+¦   ¦   ¦                   +---entity
+¦   ¦   ¦                   ¦       Role.java
+¦   ¦   ¦                   ¦       User.java
+¦   ¦   ¦                   ¦       
+¦   ¦   ¦                   +---payload
+¦   ¦   ¦                   ¦       LoginRequestDTO.java
+¦   ¦   ¦                   ¦       UserResponseDTO.java
+¦   ¦   ¦                   ¦       
+¦   ¦   ¦                   +---repository
+¦   ¦   ¦                   ¦       RoleRepository.java
+¦   ¦   ¦                   ¦       UserRepository.java
+¦   ¦   ¦                   ¦       
+¦   ¦   ¦                   +---service
+¦   ¦   ¦                       ¦   AuthService.java
+¦   ¦   ¦                       ¦   UserService.java
+¦   ¦   ¦                       ¦   
+¦   ¦   ¦                       +---security
+¦   ¦   ¦                               JWTFilter.java
+¦   ¦   ¦                               JWTUtil.java
+¦   ¦   ¦                               
+¦   ¦   +---resources
+¦   ¦       ¦   application.properties
+¦   ¦       ¦   
+¦   ¦       +---static
+¦   ¦       +---templates
+¦   +---test
+¦       +---java
+¦           +---com
+¦               +---linhkien_pc
+¦                   +---linhkien_pc_backend
+¦                           LinhkienPcBackendApplicationTests.java
+¦                           
++---target
+    ¦   linhkien-pc-backend-0.0.1-SNAPSHOT.jar
+    ¦   linhkien-pc-backend-0.0.1-SNAPSHOT.jar.original
+    ¦   
+    +---classes
+    ¦   ¦   application.properties
+    ¦   ¦   
+    ¦   +---com
+    ¦       +---linhkien_pc
+    ¦           +---linhkien_pc_backend
+    ¦               ¦   LinhkienPcBackendApplication.class
+    ¦               ¦   
+    ¦               +---analytics
+    ¦               ¦   +---controller
+    ¦               ¦   +---payload
+    ¦               ¦   +---repository
+    ¦               ¦   +---service
+    ¦               ¦       +---strategy
+    ¦               +---catalog
+    ¦               ¦   +---controller
+    ¦               ¦   +---entity
+    ¦               ¦   +---payload
+    ¦               ¦   +---repository
+    ¦               ¦   +---service
+    ¦               ¦       +---specification
+    ¦               +---chatbot
+    ¦               ¦   +---controller
+    ¦               ¦   +---entity
+    ¦               ¦   +---payload
+    ¦               ¦   +---repository
+    ¦               ¦   +---service
+    ¦               ¦       +---intent
+    ¦               +---common
+    ¦               ¦   +---config
+    ¦               ¦   +---exception
+    ¦               ¦   +---util
+    ¦               +---order
+    ¦               ¦   +---controller
+    ¦               ¦   +---entity
+    ¦               ¦   +---payload
+    ¦               ¦   +---repository
+    ¦               ¦   +---service
+    ¦               +---payment
+    ¦               ¦   +---controller
+    ¦               ¦   +---entity
+    ¦               ¦   +---repository
+    ¦               ¦   +---service
+    ¦               ¦       +---adapter
+    ¦               +---review
+    ¦               ¦   +---controller
+    ¦               ¦   +---entity
+    ¦               ¦   +---payload
+    ¦               ¦   +---repository
+    ¦               ¦   +---service
+    ¦               +---user
+    ¦                   +---controller
+    ¦                   +---entity
+    ¦                   +---payload
+    ¦                   +---repository
+    ¦                   +---service
+    ¦                       +---security
+    +---generated-sources
+    ¦   +---annotations
+    +---generated-test-sources
+    ¦   +---test-annotations
+    +---maven-archiver
+    ¦       pom.properties
+    ¦       
+    +---maven-status
+    ¦   +---maven-compiler-plugin
+    ¦       +---compile
+    ¦       ¦   +---default-compile
+    ¦       ¦           createdFiles.lst
+    ¦       ¦           inputFiles.lst
+    ¦       ¦           
+    ¦       +---testCompile
+    ¦           +---default-testCompile
+    ¦                   createdFiles.lst
+    ¦                   inputFiles.lst
+    ¦                   
+    +---test-classes
+        +---com
+            +---linhkien_pc
+                +---linhkien_pc_backend
+                        LinhkienPcBackendApplicationTests.class
+                        
